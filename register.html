@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register-page</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <div class="auth-container">
+        <h2>Daftar</h2>
+        <form action="login.html">
+            <input type="text" name="fullname" placeholder="Nama Lengkap">
+
+            <input type="email" required name="email" placeholder="Email">
+            <span class="error-message">Format email tidak valid (harus ada @)</span>
+            
+            <div class="password-failed">
+                <input type="password" placeholder="Password">   
+                <span class="material-symbols-outlined toggle-password">visibility_off</span>             
+                <span class="error-message">Password minimal harus 8 karakter!</span>
+            </div>
+
+            <div class="password-failed">
+                <input type="password" placeholder="Konfirmasi Password">
+                <span class="material-symbols-outlined toggle-password">visibility_off</span>
+                    <span class="error-message">Password tidak cocok!</span>
+            </div>
+
+            <button type="submit" class="auth-btn" disabled>Daftar</button>
+        </form>
+        <p>Sudah punya akun? <a href="login.html">Masuk di sini</a></p>
+    </div>
+
+    <script src="./js/form-handler.js"></script>
+</body>
+</html>
